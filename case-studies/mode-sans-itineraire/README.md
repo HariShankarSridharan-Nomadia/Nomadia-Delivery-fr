@@ -41,6 +41,7 @@ Le mode Sans Itinéraire est conçu pour les entreprises qui privilégient la ge
 
 ## Rubriques connexes
 
+* [Mode Sans Itinéraire et mode Itinéraire](no-route-mode-vs-route-mode.md)
 * [Personnaliser le flux de travail](personnaliser-le-flux-de-travail.md)
 * [Gérer les dépôts / bâtiments](gerer-les-depots-batiments.md)
 * [Gestion des navettes](gestion-des-navettes.md)

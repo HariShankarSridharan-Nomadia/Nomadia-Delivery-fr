@@ -226,6 +226,7 @@
   * [Réaffecter les zones manuellement](case-studies/reassign-zones-manually.md)
   * [Logistique inverse](case-studies/reverse-logistics.md)
   * [Mode Sans Itinéraire](case-studies/mode-sans-itineraire/README.md)
+    * [Mode Sans Itinéraire et mode Itinéraire](case-studies/mode-sans-itineraire/no-route-mode-vs-route-mode.md)
     * [Personnaliser le flux de travail](case-studies/mode-sans-itineraire/personnaliser-le-flux-de-travail.md)
     * [Gérer les dépôts / bâtiments](case-studies/mode-sans-itineraire/gerer-les-depots-batiments.md)
     * [Gestion des navettes](case-studies/mode-sans-itineraire/gestion-des-navettes.md)
