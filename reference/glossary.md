@@ -59,6 +59,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Pré-filtre** | Un filtre qui limite les missions chargées sur la page Missions. Voir [Pré-filtres](../missions/understanding-the-missions-page/pre-filters/README.md). |
 | **Priorité** | L’urgence d’une mission. Voir [Prioriser une mission](../missions/prioritizing-a-mission.md). |
 | **Profil utilisateur** | Un ensemble de droits d’accès partagé par plusieurs utilisateurs. Voir [Gérer le profil utilisateur](../manage-users/manage-user-profile.md). |
+| **Protection contre les modifications simultanées** | Le contrôle qui s’exécute lorsque vous cliquez sur Modifier pour une mission. Si un autre utilisateur a modifié la mission depuis son ouverture, un avertissement vous demande de recharger la dernière version avant de modifier, pour qu’aucune modification ne soit écrasée. Voir [Protection contre les modifications simultanées des missions](../missions/mission-concurrent-edit-guard.md). |
 | **PUDO** | Un point de retrait et de dépôt où les colis peuvent être laissés lorsque le client est absent. Voir [Configuration PUDO](../case-studies/pudo-configuration/README.md). |
 | **Réception** | Le contrôle des conteneurs reçus du terrain. Voir [Gestion des réceptions](../contractors/receptionmanagement.md). |
 | **Retour au donneur d’ordres** | La création des missions de retour pour les colis qui n’ont pas pu être livrés. Voir [Retour au donneur d’ordres](../return-to-contractor.md). |
