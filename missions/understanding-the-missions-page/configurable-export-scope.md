@@ -27,7 +27,7 @@ Le périmètre d’export configurable vous permet de choisir les colonnes à in
 
 ### Résultat
 
-La fenêtre **Exporter les données** s’ouvre sur l’onglet **Colonnes visibles**.
+La fenêtre **Exporter les données** s’ouvre. Elle s’ouvre sur l’onglet ou la configuration enregistrée que vous avez utilisé en dernier. La première fois, elle s’ouvre sur l’onglet **Colonnes visibles**.
 
 ## Exporter les colonnes visibles
 
@@ -64,6 +64,25 @@ Nomadia Delivery exporte les lignes sélectionnées avec les colonnes de la conf
 
 ![La fenêtre Exporter les données avec la configuration enregistrée Billing](../../.gitbook/assets/ExportScope_FR_005.jpg)
 
+## Le fichier exporté
+
+Lorsque vous cliquez sur **Exporter**, Nomadia Delivery télécharge un fichier Excel nommé d’après la page, par exemple `Shipments.xlsx`. Le fichier contient une feuille. La première ligne contient les noms des colonnes, dans l’ordre de la liste **Champs affichés**, et chaque ligne sélectionnée a une ligne en dessous. Une cellule est vide lorsque l’expédition n’a pas de valeur pour cette colonne.
+
+Dans l’exemple, la configuration **Billing** avec une expédition donne un fichier avec les colonnes **Succursale**, **Assigned Hub (Hub)** et **AssignedTransporttaion (Flow)**, et une ligne de données.
+
+## Exporter à nouveau avec l’export rapide
+
+L’**export rapide** répète votre dernier export sans ouvrir la fenêtre. L’action porte le nom de la configuration utilisée en dernier, par exemple **Export rapide - Billing**.
+
+1. Sélectionnez les lignes à exporter.
+2. Cliquez sur **Actions** puis, sous **Documents & données**, sur **Export rapide - Billing**.
+
+![L’action Export rapide dans le menu Actions](../../.gitbook/assets/ExportScope_FR_008.jpg)
+
+### Résultat
+
+Le fichier se télécharge immédiatement, avec les colonnes de la configuration utilisée en dernier.
+
 ## Créer une configuration enregistrée
 
 1. Dans la fenêtre **Exporter les données**, cliquez sur **Nouvelle configuration**.
@@ -88,6 +107,18 @@ La configuration apparaît sous **Configurations enregistrées**. Tant qu’elle
 4. Cliquez sur **Enregistrer les modifications**. Pour quitter sans enregistrer, cliquez sur **Annuler**.
 
 ![Modification de la configuration enregistrée Billing](../../.gitbook/assets/ExportScope_FR_007.jpg)
+
+## Dupliquer ou supprimer une configuration enregistrée
+
+1. Dans la fenêtre **Exporter les données**, sous **Configurations enregistrées**, cliquez sur la configuration.
+2. Pour en faire une copie, cliquez sur l’icône de copie. Une configuration nommée **Copie de** suivi du nom d’origine s’ouvre avec les mêmes champs. Modifiez-la si vous le souhaitez, puis cliquez sur **Enregistrer la configuration**.
+3. Pour supprimer la configuration, cliquez sur l’icône de corbeille, puis cliquez sur **Supprimer** lorsque Nomadia Delivery demande **Supprimer** suivi du nom et d’un point d’interrogation. Pour la conserver, cliquez sur **Annuler**.
+
+![Le message de confirmation avant la suppression d’une configuration enregistrée](../../.gitbook/assets/ExportScope_FR_009.jpg)
+
+### Résultat
+
+Une copie apparaît sous **Configurations enregistrées** lorsque vous l’enregistrez. Une configuration supprimée disparaît de la liste, et la fenêtre affiche l’onglet **Colonnes visibles**.
 
 {% hint style="info" %}
 Pendant la modification d’une configuration, **Qui peut l’utiliser** s’affiche sous forme de texte et ne peut pas être changé. Modifiez-le depuis la liste déroulante à côté du nom lorsque vous n’êtes pas en cours de modification.
