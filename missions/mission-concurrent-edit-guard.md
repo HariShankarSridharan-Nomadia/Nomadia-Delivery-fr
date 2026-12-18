@@ -1,68 +1,66 @@
 # Protection contre les modifications simultanées des missions
 
-La protection contre les modifications simultanées protège votre travail lorsque plusieurs personnes utilisent la même mission en même temps. Lorsque vous cliquez sur **Modifier** pour une mission qu’un autre utilisateur a modifiée depuis l’ouverture de votre liste, Nomadia Delivery vous avertit et vous demande de recharger d’abord la dernière version, afin qu’aucune modification ne soit perdue ou écrasée sans que vous le sachiez.
+La protection contre les modifications simultanées protège votre travail lorsque plusieurs personnes utilisent la même mission en même temps. Lorsque vous enregistrez une mission qu’un autre utilisateur ou processus a modifiée depuis que vous l’avez ouverte, Nomadia Delivery vous montre ce qui a changé et vous permet de charger la dernière version, afin qu’aucune modification ne soit perdue ou écrasée sans que vous le sachiez.
 
 ## Avant de commencer
 
-* Connectez-vous à **Nomadia Delivery** avec un profil utilisateur qui peut modifier les missions sur la page **Missions**.
-* Ouvrez la page **Missions**. Les dispatcheurs et les planificateurs travaillent souvent sur les mêmes missions en même temps : la protection est utile dès que plusieurs personnes modifient une mission.
+* Connectez-vous à **Nomadia Delivery** avec un profil utilisateur qui peut modifier les missions sur la page **Missions**. Dans la nouvelle interface, cette page s’appelle **Expéditions**, et la fenêtre utilise le mot *expédition*.
+* Ouvrez la mission que vous souhaitez modifier. Les dispatcheurs et les planificateurs travaillent souvent sur les mêmes missions en même temps : la protection est utile dès que plusieurs personnes modifient une mission.
 
 ## Présentation de la fonctionnalité
 
-* **Contrôle à la modification** : lorsque vous cliquez sur **Modifier** pour une mission, Nomadia Delivery vérifie si la mission a changé depuis que vous l’avez ouverte. Il compare la version chargée dans votre liste avec celle du serveur.
-* **Fenêtre d’avertissement** : si les deux versions ne correspondent pas, la fenêtre **Mission modified by another user** (mission modifiée par un autre utilisateur) explique qu’un autre utilisateur a modifié la mission depuis son ouverture. Elle vous demande de recharger la dernière version avant de modifier, pour ne pas écraser ses changements.
-* **Reload latest version** (recharger la dernière version) : un seul clic apporte la modification de votre collègue.
-* **Cancel** (annuler) : cliquez sur ce bouton si vous ne souhaitez pas recharger la mission maintenant.
-* **Pas d’interrogation en arrière-plan** : le contrôle s’exécute uniquement au moment de la modification. Nomadia Delivery n’interroge pas le serveur en arrière-plan, et chaque conflit est tout de même détecté.
+* **Contrôle à l’enregistrement** : lorsque vous cliquez sur **Enregistrer**, Nomadia Delivery vérifie si la mission a changé depuis que vous l’avez ouverte.
+* **Fenêtre Expédition modifiée** : si c’est le cas, la fenêtre **Expédition modifiée** explique qu’un autre utilisateur ou processus a modifié la mission depuis son ouverture. Elle liste chaque champ modifié, avec la **Valeur à l’ouverture**, la valeur **Maintenant** enregistrée sur le serveur et **Votre valeur non enregistrée**.
+* **Charger et réappliquer la sélection** : charge la dernière version et réapplique vos modifications non enregistrées pour les champs que vous laissez cochés. Le nombre entre parenthèses est le nombre de champs sélectionnés.
+* **Charger la dernière version** : charge la dernière version sans réappliquer vos modifications non enregistrées.
+* **Sélection des champs** : chaque champ de la liste a une case à cocher, ce qui vous permet de choisir les valeurs non enregistrées qui remplacent les valeurs enregistrées. Vos valeurs marquées d’un crayon remplacent les valeurs enregistrées si vous réappliquez vos modifications.
 
-## Modifier une mission qu’un collègue a changée
+## Enregistrer une mission qu’un collègue a modifiée
 
-Dans cet exemple, la page **Missions** est ouverte chez vous. Pendant ce temps, un collègue affecte le conteneur de stockage **RACK-B12** à la mission **727878249-c19c0c24** et enregistre la modification. Votre liste ne change pas d’elle-même : la colonne **Conteneur de stockage** de cette mission est donc toujours vide sur votre écran.
+Dans cet exemple, vous ouvrez une mission dont le champ **Conteneur de stockage** est vide. Pendant ce temps, un collègue sélectionne le conteneur de stockage **PAL-2026-001** sur la même mission et l’enregistre.
 
-![La page Missions, avec la colonne Conteneur de stockage encore vide pour les trois missions](../.gitbook/assets/ConcurrentEditGuard_FR_001.jpg)
+![Le formulaire de la mission tel que vous l’avez ouvert, avec le champ Conteneur de stockage vide](../.gitbook/assets/ConcurrentEditGuard_FR_001.jpg)
 
-1. Dans le tableau **Missions**, cliquez sur l’icône crayon au début de la ligne de la mission à modifier.
+![La même mission dans la session de votre collègue, avec PAL-2026-001 dans le champ Conteneur de stockage](../.gitbook/assets/ConcurrentEditGuard_FR_002.jpg)
 
-### Résultat
-
-Nomadia Delivery vérifie si la mission a changé depuis que vous l’avez ouverte. Les versions ne correspondent pas : la fenêtre **Mission modified by another user** s’ouvre. Elle indique que la mission, par exemple **727878249-c19c0c24**, a été modifiée par un autre utilisateur depuis son ouverture, et vous demande de recharger la dernière version avant de la modifier.
-
-![La fenêtre Mission modified by another user, avec les boutons Cancel et Reload latest version](../.gitbook/assets/ConcurrentEditGuard_002.jpg)
-
-## Recharger la dernière version
-
-1. Dans la fenêtre **Mission modified by another user**, cliquez sur **Reload latest version**.
+1. Dans votre propre formulaire, toujours ouvert sur la version précédente, modifiez le champ **Conteneur de stockage**, par exemple en **001**.
+2. Cliquez sur **Enregistrer**.
 
 ### Résultat
 
-Nomadia Delivery apporte la modification de votre collègue. La colonne **Conteneur de stockage** de la mission affiche maintenant **RACK-B12**.
+Nomadia Delivery détecte que la mission a changé depuis que vous l’avez ouverte, et la fenêtre **Expédition modifiée** s’ouvre. Dans l’exemple, le champ **Conteneur de stockage** était vide à l’ouverture et vaut maintenant **PAL-2026-001**. Le champ **Type de contenant** a aussi changé, pour **Palette**, à cause du conteneur de votre collègue. Votre valeur non enregistrée est **001**.
 
-![Le tableau Missions après le rechargement, avec RACK-B12 dans la colonne Conteneur de stockage](../.gitbook/assets/ConcurrentEditGuard_003.jpg)
+![La fenêtre Expédition modifiée avec les champs modifiés et les boutons Charger et réappliquer la sélection et Charger la dernière version](../.gitbook/assets/ConcurrentEditGuard_FR_003.jpg)
 
-2. Modifiez la mission selon vos besoins. La section **Mission Information** affiche l’enregistrement à jour, avec la valeur enregistrée par votre collègue, par exemple **RACK-B12**.
+## Charger la dernière version et réappliquer vos modifications
 
-### Résultat
-
-Vous modifiez l’enregistrement à jour, et la modification de votre collègue est conservée. Rien n’est écrasé.
-
-![La section Mission Information avec RACK-B12 dans le champ Conteneur de stockage](../.gitbook/assets/ConcurrentEditGuard_004.jpg)
-
-## Fermer la fenêtre sans recharger
-
-1. Dans la fenêtre **Mission modified by another user**, cliquez sur **Cancel**.
+1. Dans la fenêtre **Expédition modifiée**, laissez cochée la case de chaque champ pour lequel vous souhaitez conserver votre valeur non enregistrée.
+2. Cliquez sur **Charger et réappliquer la sélection**.
 
 ### Résultat
 
-La fenêtre se ferme et la mission n’est pas rechargée.
+La fenêtre se ferme, et le formulaire affiche la dernière version de la mission, avec la modification de votre collègue, par exemple le type de contenant **Palette**. Votre valeur sélectionnée, par exemple **001**, est de nouveau appliquée dans le formulaire mais n’est pas encore enregistrée.
+
+![Le formulaire de la mission après le rechargement, avec le type de contenant Palette et votre valeur 001 réappliquée](../.gitbook/assets/ConcurrentEditGuard_FR_004.jpg)
+
+3. Vérifiez le formulaire, puis cliquez sur **Enregistrer** pour enregistrer la mission.
+
+## Charger la dernière version sans vos modifications
+
+1. Dans la fenêtre **Expédition modifiée**, cliquez sur **Charger la dernière version**.
+
+### Résultat
+
+Le formulaire affiche la dernière version de la mission, telle que votre collègue l’a enregistrée. Vos valeurs non enregistrées ne sont pas réappliquées.
 
 ## Conseils
 
 {% hint style="info" %}
-**Le contrôle a lieu au moment de la modification** : Nomadia Delivery vérifie la mission uniquement lorsque vous cliquez sur **Modifier**. Votre liste n’est pas actualisée en arrière-plan : une modification enregistrée par un collègue apparaît lorsque vous rechargez la dernière version.
+**Le contrôle a lieu à l’enregistrement** : Nomadia Delivery vérifie la mission lorsque vous cliquez sur **Enregistrer**. Votre formulaire ouvert n’est pas actualisé en arrière-plan : une modification enregistrée par un collègue apparaît lorsque vous chargez la dernière version.
 {% endhint %}
 
 {% hint style="info" %}
-**Modifiez en toute confiance** : les dispatcheurs et les sous-traitants peuvent modifier les mêmes enregistrements, car aucune modification n’est perdue sans avertissement.
+**Ne conservez que les valeurs voulues** : décochez la case d’un champ lorsque vous préférez la valeur enregistrée par votre collègue, et réappliquez uniquement vos autres modifications.
 {% endhint %}
 
 ## Rubriques connexes
