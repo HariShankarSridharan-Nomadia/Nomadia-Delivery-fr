@@ -145,6 +145,7 @@
   * [Affectation automatique des missions aux livreurs](manage-users/auto-assign-missions-to-deliverers.md)
 * [Gérer la liste globale d’adresses](manage-global-address-list.md)
   * [Contrôler le partage des adresses avec les donneurs d’ordres](control-address-sharing-with-contractors.md)
+  * [Ma liste d’adresses](my-address-list.md)
 * [Gérer les articles](manage-articles/README.md)
   * [Créer un article](manage-articles/create-an-article.md)
   * [Ajouter des articles à une mission](manage-articles/add-articles-to-mission.md)

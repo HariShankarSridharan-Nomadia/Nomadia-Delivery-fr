@@ -203,6 +203,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
+| [Ma liste d’adresses](../my-address-list.md) | Gérer la liste globale d’adresses | Ma liste d’adresses donne à chaque utilisateur du back-office un carnet d’adresses privé, dont les adresses apparaissent dans la saisie semi-automatique de l’adresse de livraison lorsque vous créez une mission. |
 | [Mapper les champs d’adresse depuis la liste globale d’adresses](../missions/map-the-addresses-fields-from-the-global-address-list.md) | Missions | La Liste d’adresses globale offre désormais un contrôle amélioré sur la manière dont les adresses sont gérées et consultées dans Nomadia Delivery. |
 | [Mettre à jour le statut des missions en masse](../missions/bulk-update-mission-status.md) | Missions | La mise à jour en masse du statut des missions vous permet de modifier le statut de plusieurs missions en une seule action, au lieu de mettre à jour chaque mission une par une. |
 | [Missions](../missions/README.md) | Missions | Utilisez ces pages pour créer, configurer et gérer les missions dans Nomadia Delivery. |
