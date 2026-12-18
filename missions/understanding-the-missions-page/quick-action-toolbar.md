@@ -12,7 +12,7 @@ La barre d’actions rapides place les actions que vous utilisez le plus à côt
 * **Menu Actions** : le menu à gauche de la barre. Il regroupe les actions que vous pouvez lancer, comme **Optimiser**, **Affecter**, **Urgent**, **Créer & modifier**, **Regroupement & colis**, **Documents & données** et **Actions personnalisées**.
 * **Épingle** : l’icône d’épingle à droite de chaque action du menu. Une épingle pleine indique que l’action est épinglée.
 * **Nombre d’actions épinglées** : la ligne en haut du menu, par exemple **6 épinglée(s)**, indique combien d’actions sont épinglées.
-* **Bouton de la barre** : chaque action épinglée apparaît sous forme de bouton à côté de **Actions**. Une nouvelle action épinglée est ajoutée à la fin de la barre.
+* **Bouton de la barre** : chaque action épinglée apparaît sous forme de bouton à côté de **Actions**. Les boutons suivent l’ordre dans lequel vous avez épinglé les actions : une nouvelle action épinglée est donc ajoutée à la fin de la barre. Pour choisir l’ordre, épinglez les actions dans cet ordre.
 * **Rechercher une action** : la zone de recherche en haut du menu trouve une action à partir de son nom.
 * **Tout désépingler** : le lien en haut à droite du menu retire toutes les épingles d’un coup.
 * **Nombre de lignes sélectionnées** : lorsque des lignes sont sélectionnées, le bouton **Actions** indique leur nombre, et les boutons de la barre sont disponibles. Selon l’affichage, les boutons apparaissent avec leur nom ou seulement avec leur icône.
@@ -62,7 +62,9 @@ Le menu n’affiche que les actions qui correspondent, avec leur groupe et leur 
 
 ### Résultat
 
-Le bouton disparaît de la barre, et le compteur diminue. L’action reste disponible dans le menu **Actions**. Pour retirer toutes les épingles d’un coup, cliquez sur **Tout désépingler**.
+Le bouton disparaît de la barre, et le compteur diminue. L’action reste disponible dans le menu **Actions**.
+
+Pour retirer toutes les épingles d’un coup, cliquez sur **Tout désépingler** en haut à droite du menu. Tous les boutons disparaissent de la barre en même temps, sans message de confirmation, et le menu indique qu’aucune action n’est épinglée. Pour reconstruire votre barre, épinglez à nouveau les actions.
 
 ## Conseils
 
