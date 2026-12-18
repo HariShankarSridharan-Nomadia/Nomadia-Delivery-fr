@@ -1,6 +1,6 @@
 # Version d’hiver 2027
 
-La version d’hiver 2027 vous donne plus de contrôle sur les données que vous exportez et protège mieux vos modifications. Parmi les nouveautés : un périmètre d’export configurable. Lorsque vous exportez une liste, vous choisissez entre les colonnes visibles dans le tableau et l’ensemble complet des données, et Nomadia Delivery mémorise votre choix pour chaque type d’objet. Autre nouveauté : une protection contre les modifications simultanées. Lorsque vous enregistrez une mission qu’un autre utilisateur a modifiée depuis son ouverture, Nomadia Delivery montre ce qui a changé et vous permet de charger la dernière version, pour qu’aucune modification ne soit perdue sans avertissement.
+La version d’hiver 2027 vous donne plus de contrôle sur les données que vous exportez et protège mieux vos modifications. Parmi les nouveautés : un périmètre d’export configurable. Lorsque vous exportez une liste, vous choisissez entre les colonnes visibles, toutes les colonnes et une configuration enregistrée, et vous pouvez ajouter, retirer et réordonner les champs avant d’exporter. Autre nouveauté : une protection contre les modifications simultanées. Lorsque vous enregistrez une mission qu’un autre utilisateur a modifiée depuis son ouverture, Nomadia Delivery montre ce qui a changé et vous permet de charger la dernière version, pour qu’aucune modification ne soit perdue sans avertissement.
 
 Utilisez le tableau ci-dessous pour ouvrir le guide de chaque nouvelle fonctionnalité.
 
