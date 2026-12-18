@@ -41,7 +41,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Section | Ce que vous trouverez |
 | ------- | --------------------- |
 | [Nomadbot](chatbot.md) | L’assistant virtuel qui répond à vos questions. |
-| [Dernières mises à jour](summer-release-topics-2026/README.md) | Les nouveautés de chaque version : [Version d’été 2026](summer-release-topics-2026/summer-release-topics-2026.md) et [Version d’automne 2026](fall-release-2026/fall-release-2026.md). |
+| [Dernières mises à jour](summer-release-topics-2026/README.md) | Les nouveautés de chaque version : [Version d’été 2026](summer-release-topics-2026/summer-release-topics-2026.md), [Version d’automne 2026](fall-release-2026/fall-release-2026.md) et [Version d’hiver 2027](winter-release-2027/winter-release-2027.md). |
 | [Page d’accueil](page-daccueil/README.md) | L’écran d’accueil, ses KPI et les statuts des missions. |
 
 ### Guide des opérations
@@ -118,6 +118,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Connecter un système externe | [Actions personnalisées](custom-actions.md) et [Gestion sécurisée des clés d’API](secure-api-key-management.md) |
 | Limiter les missions chargées sur la page Missions | [Définir l’affichage des missions (préfiltre)](missions/understanding-the-missions-page/pre-filters/set-missions-display-prefilter.md) |
 | Sélectionner plusieurs missions à la fois | [Sélection d’une plage par Maj+clic](missions/understanding-the-missions-page/shift-click-range-selection.md) |
+| Choisir les colonnes d’un fichier d’export | [Périmètre d’export configurable](missions/understanding-the-missions-page/configurable-export-scope.md) |
 | Copier une configuration de mission | [Cloner une configuration de mission](missions/clone-a-mission-configuration.md) |
 | Transférer des configurations de mission vers un autre compte | [Importer et exporter des configurations de mission en JSON](missions/import-and-export-mission-configurations-as-json.md) |
 | Choisir les blocs d’adresse visibles par un profil utilisateur | [Visibilité des blocs du carnet d’adresses par profil utilisateur](contractors/address-list-block-visibility-per-user-profile.md) |
@@ -131,7 +132,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Planifier les tournées de nuit et les vrais points de départ des chauffeurs | [Améliorations des contraintes de planification](simulation/planning-constraint-enhancements.md) |
 | Vérifier où les livraisons sont validées, et planifier les tournées avec des vitesses selon l’heure | [Contrôle de distance par géorepérage et congestion horaire](geofence-distance-check-and-hourly-congestion.md) |
 | Comparer le mode Sans Itinéraire et le mode Itinéraire | [Mode Sans Itinéraire et mode Itinéraire](case-studies/mode-sans-itineraire/no-route-mode-vs-route-mode.md) |
-| Voir les nouveautés | [Version d’automne 2026](fall-release-2026/fall-release-2026.md) |
+| Voir les nouveautés | [Version d’automne 2026](fall-release-2026/fall-release-2026.md) et [Version d’hiver 2027](winter-release-2027/winter-release-2027.md) |
 | Trouver une rubrique par son nom | [Trouver une rubrique (A–Z)](reference/find-a-topic.md) |
 | Comprendre un terme | [Glossaire](reference/glossary.md) |
 

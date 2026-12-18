@@ -54,6 +54,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Navette** | Une ressource de transport qui déplace les marchandises entre les bâtiments. Voir [Gestion des navettes](../case-studies/mode-sans-itineraire/gestion-des-navettes.md). |
 | **Nomadbot** | L’assistant virtuel de Nomadia Delivery. Voir [Nomadbot](../chatbot.md). |
 | **Optimisation** | Le calcul qui construit les tournées à partir des missions, des véhicules et des contraintes. Voir [Optimiser les livraisons](../simulation/simulation-deliveries-optimize.md). |
+| **Périmètre d’export** | Les colonnes que contient un fichier d’export : **Visible columns only** (les colonnes affichées dans le tableau) ou **Full export** (toutes les colonnes, y compris les colonnes masquées). Nomadia Delivery mémorise le choix pour chaque type d’objet. Voir [Périmètre d’export configurable](../missions/understanding-the-missions-page/configurable-export-scope.md). |
 | **Portail de réservation** | La page où les clients réservent ou reportent un créneau de livraison. Voir [Portail de réservation](../booking-portal/README.md). |
 | **Pré-filtre** | Un filtre qui limite les missions chargées sur la page Missions. Voir [Pré-filtres](../missions/understanding-the-missions-page/pre-filters/README.md). |
 | **Priorité** | L’urgence d’une mission. Voir [Prioriser une mission](../missions/prioritizing-a-mission.md). |
