@@ -64,6 +64,35 @@ Nomadia Delivery exporte les lignes sélectionnées avec les colonnes de la conf
 
 ![La fenêtre Exporter les données avec la configuration enregistrée Billing](../../.gitbook/assets/ExportScope_FR_005.jpg)
 
+## Créer une configuration enregistrée
+
+1. Dans la fenêtre **Exporter les données**, cliquez sur **Nouvelle configuration**.
+2. Dans **Nom**, saisissez un nom pour la configuration.
+3. Dans **Qui peut l’utiliser**, choisissez **Moi uniquement**, **Utilisateurs internes** ou **Tout le monde**.
+4. Ajoutez, retirez et réordonnez les champs. La nouvelle configuration commence avec les colonnes visibles.
+5. Cliquez sur **Enregistrer la configuration**.
+
+Pour quitter sans enregistrer, cliquez sur **Annuler**.
+
+![Une nouvelle configuration avec les champs Nom et Qui peut l’utiliser](../../.gitbook/assets/ExportScope_FR_006.jpg)
+
+### Résultat
+
+La configuration apparaît sous **Configurations enregistrées**. Tant qu’elle n’est pas enregistrée, elle s’affiche comme **Configuration sans titre** avec le statut **Pas encore enregistrée**.
+
+## Modifier une configuration enregistrée
+
+1. Dans la fenêtre **Exporter les données**, sous **Configurations enregistrées**, cliquez sur la configuration.
+2. Cliquez sur l’icône en forme de crayon.
+3. Modifiez le nom, ou ajoutez, retirez et réordonnez les champs.
+4. Cliquez sur **Enregistrer les modifications**. Pour quitter sans enregistrer, cliquez sur **Annuler**.
+
+![Modification de la configuration enregistrée Billing](../../.gitbook/assets/ExportScope_FR_007.jpg)
+
+{% hint style="info" %}
+Pendant la modification d’une configuration, **Qui peut l’utiliser** s’affiche sous forme de texte et ne peut pas être changé. Modifiez-le depuis la liste déroulante à côté du nom lorsque vous n’êtes pas en cours de modification.
+{% endhint %}
+
 ## Conseils
 
 {% hint style="info" %}
