@@ -64,7 +64,7 @@ Le menu n’affiche que les actions qui correspondent, avec leur groupe et leur 
 
 Le bouton disparaît de la barre, et le compteur diminue. L’action reste disponible dans le menu **Actions**.
 
-Pour retirer toutes les épingles d’un coup, cliquez sur **Tout désépingler** en haut à droite du menu. Tous les boutons disparaissent de la barre en même temps, sans message de confirmation, et le menu indique qu’aucune action n’est épinglée. Pour reconstruire votre barre, épinglez à nouveau les actions.
+Pour retirer toutes les épingles d’un coup, cliquez sur **Tout désépingler** en haut à droite du menu. Tous les boutons disparaissent de la barre en même temps, sans message de confirmation, et le menu affiche **Aucune action épinglée**. Pour reconstruire votre barre, épinglez à nouveau les actions.
 
 ## Conseils
 
