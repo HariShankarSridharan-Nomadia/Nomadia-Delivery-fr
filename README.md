@@ -119,6 +119,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Limiter les missions chargées sur la page Missions | [Définir l’affichage des missions (préfiltre)](missions/understanding-the-missions-page/pre-filters/set-missions-display-prefilter.md) |
 | Sélectionner plusieurs missions à la fois | [Sélection d’une plage par Maj+clic](missions/understanding-the-missions-page/shift-click-range-selection.md) |
 | Choisir les colonnes d’un fichier d’export | [Périmètre d’export configurable](missions/understanding-the-missions-page/configurable-export-scope.md) |
+| Lancer en un clic les actions que vous utilisez le plus | [Barre d’actions rapides](missions/understanding-the-missions-page/quick-action-toolbar.md) |
 | Éviter d’écraser la modification d’un collègue lorsque vous modifiez une mission | [Protection contre les modifications simultanées des missions](missions/mission-concurrent-edit-guard.md) |
 | Copier une configuration de mission | [Cloner une configuration de mission](missions/clone-a-mission-configuration.md) |
 | Transférer des configurations de mission vers un autre compte | [Importer et exporter des configurations de mission en JSON](missions/import-and-export-mission-configurations-as-json.md) |

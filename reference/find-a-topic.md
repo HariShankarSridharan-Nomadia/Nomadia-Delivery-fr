@@ -38,6 +38,12 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Attribution des sous-zones](../case-studies/assigning-sub-zones.md) | Études de cas | Transformez les formes de la carte en territoires opérationnels en les attribuant à des équipes et livreurs spécifiques. |
 | [Attribution des zones aux missions](../case-studies/assigning-zones-to-missions.md) | Études de cas | Cette fonctionnalité associe automatiquement les nouvelles missions à des secteurs de livraison prédéfinis dès leur entrée dans le système. |
 
+## B
+
+| Rubrique | Section | Ce qu’elle vous permet de faire |
+| -------- | ------- | ------------------------------- |
+| [Barre d’actions rapides](../missions/understanding-the-missions-page/quick-action-toolbar.md) | Missions | La barre d’actions rapides vous permet d’épingler depuis le menu Actions les actions que vous utilisez le plus, pour qu’elles apparaissent sous forme de boutons dans la barre de la page Missions et se lancent en un clic. |
+
 ## C
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
@@ -321,7 +327,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Verrouiller et déverrouiller des livraisons](../simulation/simulation-deliveries-lock-unlock.md) | Simulation | Cette page explique comment verrouiller des livraisons pour les conserver telles quelles, et comment les déverrouiller à nouveau. |
 | [Version d’automne 2026](../fall-release-2026/fall-release-2026.md) | Dernières mises à jour | La version d’automne 2026 vous donne plus de contrôle sur les missions, les conteneurs, les tickets et les intégrations. |
 | [Version d’été 2026](../summer-release-topics-2026/summer-release-topics-2026.md) | Dernières mises à jour | La version d’été 2026 apporte de nouvelles fonctionnalités dans le mode sans itinéraire, la gestion des conteneurs, les tournées, les missions, les donneurs d’ordres et les notifications. |
-| [Version d’hiver 2027](../winter-release-2027/winter-release-2027.md) | Dernières mises à jour | La version d’hiver 2027 vous donne plus de contrôle sur les données que vous exportez, avec un périmètre d’export configurable, et protège vos modifications grâce à une protection contre les modifications simultanées. |
+| [Version d’hiver 2027](../winter-release-2027/winter-release-2027.md) | Dernières mises à jour | La version d’hiver 2027 vous donne plus de contrôle sur les données que vous exportez, avec un périmètre d’export configurable, protège vos modifications grâce à une protection contre les modifications simultanées et ajoute une barre d’actions rapides. |
 | [Visibilité des blocs du carnet d’adresses par profil utilisateur](../contractors/address-list-block-visibility-per-user-profile.md) | Sous-traitants | La visibilité des blocs du carnet d’adresses par profil utilisateur permet aux administrateurs de décider quels blocs du carnet d’adresses chaque rôle voit. |
 | [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md) | Missions | Les missions Visit constituent une nouvelle catégorie de tâches opérationnelles qui permettent aux transporteurs de planifier des visites chez les clients sans avoir à gérer les enlèvements ou les livraisons de colis. |
 | [Vue Gantt](../routes/ganttview.md) | Itinéraires | La vue Gantt affiche les informations complètes des itinéraires dans Nomadia Delivery. |
