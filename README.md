@@ -127,6 +127,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Garder un carnet d’adresses privé pour les adresses que je saisis souvent | [Ma liste d’adresses](my-address-list.md) |
 | Définir un seul ordre des statuts pour toutes les missions de conteneur | [Ordre des statuts unifié pour les missions de conteneur](manage-container-types/unified-status-order-for-container-missions.md) |
 | Réutiliser les mêmes colonnes d’export pour un rapport récurrent | [Modèles de colonnes d’export enregistrés](missions/understanding-the-missions-page/saved-export-column-templates.md) |
+| Comparer la contribution de chaque utilisateur, succursale, secteur ou chargeur à un KPI du tableau de bord | [Nouveaux KPI du tableau de bord et courbes de performance](new-dashboard-kpis-and-performance-curves.md) |
 | Remonter à un niveau supérieur de l’onglet Configuration | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) |
 | Donner aux donneurs d’ordres l’accès à un ensemble d’adresses | [Groupes d’adresses pour les donneurs d’ordres](contractors/address-list-groups-for-contractors.md) |
 | Afficher les totaux d’articles sur les feuilles de chargement | [Agrégation des articles dans les feuilles de chargement](manage-document-templates/article-aggregation-in-loading-sheets.md) |

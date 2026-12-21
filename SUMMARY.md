@@ -131,6 +131,7 @@
   * [Créer un ticket](manage-tickets/creating-a-ticket.md)
   * [Tickets et relances automatiques pour les donneurs d’ordres](manage-tickets/automated-contractor-tickets-and-reminders.md)
 * [Tableaux de bord personnalisés](custom-dashboards.md)
+  * [Nouveaux KPI du tableau de bord et courbes de performance](new-dashboard-kpis-and-performance-curves.md)
 
 ## Guide de l’administrateur
 

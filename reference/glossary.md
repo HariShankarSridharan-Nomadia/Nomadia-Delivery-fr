@@ -68,6 +68,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Réception** | Le contrôle des conteneurs reçus du terrain. Voir [Gestion des réceptions](../contractors/receptionmanagement.md). |
 | **Retour au donneur d’ordres** | La création des missions de retour pour les colis qui n’ont pas pu être livrés. Voir [Retour au donneur d’ordres](../return-to-contractor.md). |
 | **Sectorisation** | La création automatique de secteurs de livraison équilibrés. Voir [Créer des zones postales par gestion territoriale (sectorisation)](../manage-studies-and-zones/create-postal-zones-by-territory-management-sectorization.md). |
+| **Segmenter par** | Un réglage de widget du tableau de bord qui divise une courbe en une ligne par utilisateur, succursale, secteur ou chargeur, avec les 10 plus importants et les autres sous « Autres ». Voir [Nouveaux KPI du tableau de bord et courbes de performance](../new-dashboard-kpis-and-performance-curves.md). |
 | **Sélection d’une plage** | La sélection d’un bloc de lignes consécutives d’un tableau par un clic puis un Maj+clic. Voir [Sélection d’une plage par Maj+clic](../missions/understanding-the-missions-page/shift-click-range-selection.md). |
 | **Seuil d’alerte** | Une limite qui déclenche une alerte lorsqu’une valeur opérationnelle est dépassée. Voir [Gestion des alertes](../alertmanagement.md). |
 | **Simulation** | Le résultat d’une optimisation des tournées, que vous vérifiez et ajustez avant de valider les tournées. Voir [Simulation](../simulation/simulation.md). |
