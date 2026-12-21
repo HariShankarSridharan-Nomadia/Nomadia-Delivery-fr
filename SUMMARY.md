@@ -64,6 +64,7 @@
     * [Filtres de colonnes de type Excel](missions/understanding-the-missions-page/excel-style-column-filters.md)
     * [Sélection d’une plage par Maj+clic](missions/understanding-the-missions-page/shift-click-range-selection.md)
     * [Périmètre d’export configurable](missions/understanding-the-missions-page/configurable-export-scope.md)
+    * [Modèles de colonnes d’export enregistrés](missions/understanding-the-missions-page/saved-export-column-templates.md)
     * [Barre d’actions rapides](missions/understanding-the-missions-page/quick-action-toolbar.md)
     * [Rechercher une mission](missions/understanding-the-missions-page/search-for-a-mission.md)
     * [Afficher les informations d’une mission](missions/understanding-the-missions-page/view-a-mission-information.md)
