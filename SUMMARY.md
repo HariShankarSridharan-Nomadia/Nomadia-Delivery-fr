@@ -159,6 +159,7 @@
   * [Notifications groupées pour les missions de conteneur](manage-container-types/groupnotificationsforthecontainermissions.md)
   * [Suivre chaque conteneur par son identifiant unique](manage-container-types/track-individual-containers-by-unique-id.md)
   * [Suivre le nombre de palettes tout au long du cycle de livraison](manage-container-types/track-pallet-counts-across-the-delivery-cycle.md)
+  * [Ordre des statuts unifié pour les missions de conteneur](manage-container-types/unified-status-order-for-container-missions.md)
 * [Gérer la bibliothèque de documents](manage-document-library/README.md)
   * [Gérer les documents de mission](manage-document-library/manage-mission-documents.md)
   * [Recommandations de documents](manage-document-library/document-recommendations.md)

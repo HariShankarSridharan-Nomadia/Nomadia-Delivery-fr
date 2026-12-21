@@ -234,6 +234,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Optimisation des missions pour l’agence](../case-studies/optimizing-missions-for-agency.md) | Études de cas | Nomadia Delivery automatise le processus, de la sélection des missions à la création d’itinéraires optimisés. |
 | [Optimiser les livraisons](../simulation/simulation-deliveries-optimize.md) | Simulation | Cette page explique comment optimiser les livraisons sélectionnées dans une simulation. |
 | [Ordonnancer un seul itinéraire](../simulation/simulation-deliveries-single-route-ordering.md) | Simulation | Cette page explique comment utiliser Ordonnancement sur un seul itinéraire pour construire une séquence optimisée unique avec les livraisons que vous sélectionnez. |
+| [Ordre des statuts unifié pour les missions de conteneur](../manage-container-types/unified-status-order-for-container-missions.md) | Gérer les types de conteneurs | L’ordre des statuts unifié permet à un administrateur de classer une seule fois les statuts pour tout le compte, et applique cet ordre automatiquement à chaque mission enfant de vos conteneurs. |
 
 ## P
 
