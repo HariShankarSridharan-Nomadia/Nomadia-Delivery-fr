@@ -76,13 +76,13 @@ La page de démarrage ne peut pas être masquée : choisissez d’abord une autr
 
 ![La section Aperçu avec un contenu d’exemple](.gitbook/assets/PortalCustom_FR_006.jpg)
 
-![Illustration de l’aperçu avec un logo personnalisé, une couleur principale verte et des champs en lecture seule jaunes](.gitbook/assets/PortalCustom_007.jpg)
+![L’aperçu avec un arrière-plan du portail bleu doux et des champs en lecture seule jaunes, avant l’enregistrement](.gitbook/assets/PortalCustom_FR_007.png)
 
 ### Résultat
 
 **Enregistré** s’affiche en bas de la page. Vos réglages sont enregistrés immédiatement, sans déploiement. À leur prochaine connexion, vos utilisateurs ont le nouveau menu et arrivent sur la page que vous avez choisie. Si vous aviez réglé les onglets avant cette version, l’ordre et la visibilité de vos modules sont repris automatiquement, sans rien à migrer.
 
-![Illustration d’un ordre des modules et d’un module masqué repris d’avant la version](.gitbook/assets/PortalCustom_008.jpg)
+![Illustration d’un ordre des modules et d’un module masqué repris d’avant la version](.gitbook/assets/PortalCustom_FR_008.jpg)
 
 ## Conseils
 
