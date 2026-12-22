@@ -172,6 +172,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Héritage de l’enfant vers le parent](../manage-container-types/childtoparentinheritance.md) | Gérer les types de conteneurs | L’héritage de l’enfant vers le parent synchronise automatiquement les données des conteneurs enfants vers les conteneurs parents. |
 | [Héritage du parent vers l’enfant](../manage-container-types/parenttochildinheritance.md) | Gérer les types de conteneurs | La fonctionnalité Héritage du parent vers l’enfant synchronise automatiquement les paramètres d’un conteneur parent vers ses conteneurs enfants. |
 | [Hériter des données de mission depuis la liste des sous-traitants et des adresses](../missions/custom-fields/inherit-mission-data-from-contractor-and-address-list.md) | Missions | Cette fonctionnalité accélère la création des missions en héritant automatiquement des données des champs personnalisés, ce qui réduit la saisie manuelle. |
+| [Historique des modifications de mission](../missions/mission-change-history.md) | Missions | Ouvrez l’onglet Modifications de la fiche d’expédition d’une mission pour voir qui a modifié la mission, quand, depuis quelle source (back-office, scan, import, API, modification groupée ou mobile), et chaque champ avant et après, puis exportez l’historique. |
 
 ## I
 

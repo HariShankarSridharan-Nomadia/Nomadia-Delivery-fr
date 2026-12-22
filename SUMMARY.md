@@ -24,6 +24,7 @@
     * [Création d’adresse ad hoc](missions/adhocaddresscreation.md)
   * [Journaux des missions](missions/journaux-des-missions.md)
   * [Protection contre les modifications simultanées des missions](missions/mission-concurrent-edit-guard.md)
+  * [Historique des modifications de mission](missions/mission-change-history.md)
   * [Journaux d’audit](missions/auditlogs.md)
   * [Sélectionner des missions sur la carte](missions/select-missions-from-the-map.md)
   * [Modifier en masse les données de mission](missions/bulk-edit-mission-data.md)

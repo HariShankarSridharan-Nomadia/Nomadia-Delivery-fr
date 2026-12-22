@@ -66,5 +66,6 @@ Le formulaire affiche la dernière version de la mission, telle que votre collè
 ## Rubriques connexes
 
 * [Missions](README.md)
+* [Historique des modifications de mission](mission-change-history.md)
 * [Comprendre la page des missions](understanding-the-missions-page/README.md)
 * [Version d’hiver 2027](../winter-release-2027/winter-release-2027.md)
