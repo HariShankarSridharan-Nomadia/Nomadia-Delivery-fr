@@ -86,6 +86,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Transporteur** | Le transporteur qui utilise Nomadia Delivery pour planifier et effectuer les missions de ses donneurs d’ordres. Voir [Introduction](../README.md). |
 | **Type de conteneur** | Le type de conteneur, avec les règles d’héritage du statut, des attributs et des documents entre missions parentes et enfants. Voir [Modifier un type de conteneur](../manage-container-types/edit-a-container-type.md). |
 | **Type de mission** | Le type de la mission, comme la livraison, la collecte, la visite ou le drop shipping. Voir [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md). |
+| **Utilisateurs additionnels** | Un quota d’utilisateurs ajouté à vos utilisateurs à temps plein, par exemple pour la haute saison. Dans ce quota, vous pouvez créer ou activer des utilisateurs saisonniers tout de suite. Voir [Utilisateurs additionnels pour la haute saison](../manage-users/additional-users-for-peak-season.md). |
 | **Valider une tournée** | Confirmer les tournées d’une simulation pour qu’elles puissent être utilisées et publiées. Voir [Valider les itinéraires](../simulation/simulation-routes-validate.md). |
 | **Visite** | Un type de mission pour une visite chez un client sans collecte ni livraison. Voir [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md). |
 | **Vue Gantt** | Une vue chronologique des tournées et de leurs arrêts. Voir [Vue Gantt](../routes/ganttview.md). |

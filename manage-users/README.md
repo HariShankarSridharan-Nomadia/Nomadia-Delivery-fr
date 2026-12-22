@@ -30,6 +30,7 @@ Depuis cet écran, vous pouvez ajouter de nouveaux utilisateurs, créer des util
 * [Mobile - Rôles et droits](mobile-roles-and-rights.md)
 * [Web - Rôles et droits](web-roles-and-rights.md)
 * [Affectation automatique des missions aux livreurs](auto-assign-missions-to-deliverers.md)
+* [Utilisateurs additionnels pour la haute saison](additional-users-for-peak-season.md)
 
 ## Rubriques connexes
 

@@ -146,6 +146,7 @@
   * [Mobile - Rôles et droits](manage-users/mobile-roles-and-rights.md)
   * [Web - Rôles et droits](manage-users/web-roles-and-rights.md)
   * [Affectation automatique des missions aux livreurs](manage-users/auto-assign-missions-to-deliverers.md)
+  * [Utilisateurs additionnels pour la haute saison](manage-users/additional-users-for-peak-season.md)
 * [Gérer la liste globale d’adresses](manage-global-address-list.md)
   * [Contrôler le partage des adresses avec les donneurs d’ordres](control-address-sharing-with-contractors.md)
   * [Ma liste d’adresses](my-address-list.md)

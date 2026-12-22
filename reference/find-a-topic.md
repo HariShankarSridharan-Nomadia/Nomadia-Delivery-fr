@@ -322,6 +322,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
+| [Utilisateurs additionnels pour la haute saison](../manage-users/additional-users-for-peak-season.md) | Gérer les utilisateurs | Ouvrez Mon abonnement dans le menu de votre compte pour voir vos utilisateurs à temps plein et additionnels, les utilisateurs activés (un utilisateur web et mobile compte une seule fois) et les utilisateurs chargeurs, puis ajoutez des utilisateurs saisonniers dans votre quota additionnel. |
 | [Utiliser les informations graphiques](../simulation/simulation-map-graphical-information.md) | Simulation | Cette page explique comment utiliser Informations graphiques pour colorer la carte ou afficher la densité des points qui s’y trouvent. |
 
 ## V
