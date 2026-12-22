@@ -204,6 +204,7 @@
 * [Configuration de sondages personnalisés](configuring-customized-surveys.md)
   * [Photos de l’état du véhicule](vehicle-condition-photos.md)
 * [Personnaliser les onglets de navigation](customize-navigation-tabs.md)
+* [Personnalisation du portail collaborateur](collaborator-portal-customization.md)
 * [Configuration des raccourcis clavier](keyboard-shortcuts-configuration.md)
 * [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md)
 

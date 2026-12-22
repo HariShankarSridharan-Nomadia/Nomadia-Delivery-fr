@@ -75,6 +75,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | [Portail de réservation](booking-portal/README.md) | La réservation et le report des créneaux de livraison par les clients. |
 | [Configuration de sondages personnalisés](configuring-customized-surveys.md) | Les sondages et les photos de l’état du véhicule. |
 | [Personnaliser les onglets de navigation](customize-navigation-tabs.md) | L’ordre des onglets de l’en-tête. |
+| [Personnalisation du portail collaborateur](collaborator-portal-customization.md) | Les modules, la page de démarrage, les actions de l’accueil, les couleurs et les logos du portail. |
 | [Configuration des raccourcis clavier](keyboard-shortcuts-configuration.md) | Les raccourcis clavier du back-office. |
 | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) | Le fil d’Ariane cliquable de l’onglet Configuration. |
 
@@ -128,6 +129,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Définir un seul ordre des statuts pour toutes les missions de conteneur | [Ordre des statuts unifié pour les missions de conteneur](manage-container-types/unified-status-order-for-container-missions.md) |
 | Réutiliser les mêmes colonnes d’export pour un rapport récurrent | [Modèles de colonnes d’export enregistrés](missions/understanding-the-missions-page/saved-export-column-templates.md) |
 | Comparer la contribution de chaque utilisateur, succursale, secteur ou chargeur à un KPI du tableau de bord | [Nouveaux KPI du tableau de bord et courbes de performance](new-dashboard-kpis-and-performance-curves.md) |
+| Adapter le portail avec mes couleurs, mes logos, mes modules et ma page de démarrage | [Personnalisation du portail collaborateur](collaborator-portal-customization.md) |
 | Remonter à un niveau supérieur de l’onglet Configuration | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) |
 | Donner aux donneurs d’ordres l’accès à un ensemble d’adresses | [Groupes d’adresses pour les donneurs d’ordres](contractors/address-list-groups-for-contractors.md) |
 | Afficher les totaux d’articles sur les feuilles de chargement | [Agrégation des articles dans les feuilles de chargement](manage-document-templates/article-aggregation-in-loading-sheets.md) |
