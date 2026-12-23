@@ -39,3 +39,4 @@ Utilisez les rubriques ci-dessous pour enregistrer des sous-traitants, créer de
 
 * [Gestion des sous-traitants](../subcontractor-management/README.md)
 * [Gérer les utilisateurs](../manage-users/README.md)
+* [Modification en masse des donneurs d’ordres, des sous-traitants et des utilisateurs](bulk-edit-contractors-subcontractors-and-users.md)

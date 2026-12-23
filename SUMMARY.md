@@ -122,6 +122,7 @@
   * [Coloration et filtre](contractors/coloring-and-filter.md)
   * [Restrictions des sous-traitants](contractors/contractor-restrictions.md)
   * [Plans fixes et récurrents](contractors/fixed-and-recurring-plans.md)
+  * [Modification en masse des donneurs d’ordres, des sous-traitants et des utilisateurs](contractors/bulk-edit-contractors-subcontractors-and-users.md)
   * [Gestion des réceptions](contractors/receptionmanagement.md)
 * [Gestion des sous-traitants](subcontractor-management/README.md)
   * [Enregistrer un sous-traitant](subcontractor-management/register-a-subcontractor.md)
