@@ -63,6 +63,7 @@
     * [Modifier l’ordre des raccourcis de statut des missions](missions/understanding-the-missions-page/change-the-order-of-mission-status-shortcuts.md)
     * [Filtrer le tableau à l’aide de critères](missions/understanding-the-missions-page/filter-the-table-using-criteria.md)
     * [Filtres de colonnes de type Excel](missions/understanding-the-missions-page/excel-style-column-filters.md)
+    * [Filtres avancés ET/OU](missions/understanding-the-missions-page/advanced-and-or-filters.md)
     * [Sélection d’une plage par Maj+clic](missions/understanding-the-missions-page/shift-click-range-selection.md)
     * [Périmètre d’export configurable](missions/understanding-the-missions-page/configurable-export-scope.md)
     * [Modèles de colonnes d’export enregistrés](missions/understanding-the-missions-page/saved-export-column-templates.md)

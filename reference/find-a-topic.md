@@ -124,6 +124,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
 | [Filtrer le tableau à l’aide de critères](../missions/understanding-the-missions-page/filter-the-table-using-criteria.md) | Missions | Filtrez le tableau des missions à l’aide de critères construits à partir d’une condition, d’un opérateur et d’une valeur. |
+| [Filtres avancés ET/OU](../missions/understanding-the-missions-page/advanced-and-or-filters.md) | Missions | Cliquez sur Avancé dans la barre de filtre du tableau des missions pour créer des groupes de conditions reliées par ET dans un groupe et par OU entre les groupes, vérifiez le compteur en direct et la requête en langage courant, puis appliquez-la. |
 | [Filtres de colonnes de type Excel](../missions/understanding-the-missions-page/excel-style-column-filters.md) | Missions | Les filtres de colonnes de type Excel vous permettent de filtrer n’importe quel tableau directement depuis les en-têtes de ses colonnes, comme dans un tableur. |
 | [Fusion des sous-zones](../case-studies/sub-sectorize-primary-zone/merging-sub-zones.md) | Études de cas | La fusion des sous-zones recombine des territoires divisés une fois le pic de demande passé. |
 

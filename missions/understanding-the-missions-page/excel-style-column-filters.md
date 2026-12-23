@@ -73,4 +73,5 @@ La ligne de filtre est affichée ou masquée pour ce tableau uniquement. Les aut
 
 * [Comprendre la page des missions](README.md)
 * [Filtrer le tableau à l’aide de critères](filter-the-table-using-criteria.md)
+* [Filtres avancés ET/OU](advanced-and-or-filters.md)
 * [Rechercher une mission](search-for-a-mission.md)
