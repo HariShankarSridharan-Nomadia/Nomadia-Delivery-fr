@@ -128,4 +128,3 @@ La suppression des tableaux de bord permet aux transporteurs de mieux gérer et 
 
 * [Page d’accueil](page-daccueil/README.md)
 * [Configurer l’affichage de mes KPI](page-daccueil/configurer-laffichage-de-mes-kpi.md)
-* [Nouveaux KPI du tableau de bord et courbes de performance](new-dashboard-kpis-and-performance-curves.md)

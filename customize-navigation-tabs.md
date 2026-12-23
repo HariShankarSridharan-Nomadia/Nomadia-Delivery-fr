@@ -86,6 +86,5 @@ L’ordre par défaut est rétabli, tous les onglets sont de nouveau visibles et
 
 ## Rubriques connexes
 
-* [Personnalisation du portail collaborateur](collaborator-portal-customization.md)
 * [Configuration des raccourcis clavier](keyboard-shortcuts-configuration.md)
 * [Gérer les utilisateurs](manage-users/README.md)

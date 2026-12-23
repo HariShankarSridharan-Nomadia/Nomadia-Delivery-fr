@@ -41,7 +41,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Section | Ce que vous trouverez |
 | ------- | --------------------- |
 | [Nomadbot](chatbot.md) | L’assistant virtuel qui répond à vos questions. |
-| [Dernières mises à jour](summer-release-topics-2026/README.md) | Les nouveautés de chaque version : [Version d’été 2026](summer-release-topics-2026/summer-release-topics-2026.md), [Version d’automne 2026](fall-release-2026/fall-release-2026.md) et [Version d’hiver 2027](winter-release-2027/winter-release-2027.md). |
+| [Dernières mises à jour](summer-release-topics-2026/README.md) | Les nouveautés de chaque version : [Version d’été 2026](summer-release-topics-2026/summer-release-topics-2026.md) et [Version d’automne 2026](fall-release-2026/fall-release-2026.md). |
 | [Page d’accueil](page-daccueil/README.md) | L’écran d’accueil, ses KPI et les statuts des missions. |
 
 ### Guide des opérations
@@ -75,7 +75,6 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | [Portail de réservation](booking-portal/README.md) | La réservation et le report des créneaux de livraison par les clients. |
 | [Configuration de sondages personnalisés](configuring-customized-surveys.md) | Les sondages et les photos de l’état du véhicule. |
 | [Personnaliser les onglets de navigation](customize-navigation-tabs.md) | L’ordre des onglets de l’en-tête. |
-| [Personnalisation du portail collaborateur](collaborator-portal-customization.md) | Les modules, la page de démarrage, les actions de l’accueil, les couleurs et les logos du portail. |
 | [Configuration des raccourcis clavier](keyboard-shortcuts-configuration.md) | Les raccourcis clavier du back-office. |
 | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) | Le fil d’Ariane cliquable de l’onglet Configuration. |
 
@@ -119,19 +118,9 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Connecter un système externe | [Actions personnalisées](custom-actions.md) et [Gestion sécurisée des clés d’API](secure-api-key-management.md) |
 | Limiter les missions chargées sur la page Missions | [Définir l’affichage des missions (préfiltre)](missions/understanding-the-missions-page/pre-filters/set-missions-display-prefilter.md) |
 | Sélectionner plusieurs missions à la fois | [Sélection d’une plage par Maj+clic](missions/understanding-the-missions-page/shift-click-range-selection.md) |
-| Choisir les colonnes d’un fichier d’export | [Périmètre d’export configurable](missions/understanding-the-missions-page/configurable-export-scope.md) |
-| Lancer en un clic les actions que vous utilisez le plus | [Barre d’actions rapides](missions/understanding-the-missions-page/quick-action-toolbar.md) |
-| Éviter d’écraser la modification d’un collègue lorsque vous modifiez une mission | [Protection contre les modifications simultanées des missions](missions/mission-concurrent-edit-guard.md) |
 | Copier une configuration de mission | [Cloner une configuration de mission](missions/clone-a-mission-configuration.md) |
 | Transférer des configurations de mission vers un autre compte | [Importer et exporter des configurations de mission en JSON](missions/import-and-export-mission-configurations-as-json.md) |
 | Choisir les blocs d’adresse visibles par un profil utilisateur | [Visibilité des blocs du carnet d’adresses par profil utilisateur](contractors/address-list-block-visibility-per-user-profile.md) |
-| Garder un carnet d’adresses privé pour les adresses que je saisis souvent | [Ma liste d’adresses](my-address-list.md) |
-| Définir un seul ordre des statuts pour toutes les missions de conteneur | [Ordre des statuts unifié pour les missions de conteneur](manage-container-types/unified-status-order-for-container-missions.md) |
-| Réutiliser les mêmes colonnes d’export pour un rapport récurrent | [Modèles de colonnes d’export enregistrés](missions/understanding-the-missions-page/saved-export-column-templates.md) |
-| Comparer la contribution de chaque utilisateur, succursale, secteur ou chargeur à un KPI du tableau de bord | [Nouveaux KPI du tableau de bord et courbes de performance](new-dashboard-kpis-and-performance-curves.md) |
-| Adapter le portail avec mes couleurs, mes logos, mes modules et ma page de démarrage | [Personnalisation du portail collaborateur](collaborator-portal-customization.md) |
-| Voir qui a modifié une mission, quand, et les valeurs avant et après | [Historique des modifications de mission](missions/mission-change-history.md) |
-| Vérifier combien d’utilisateurs mon compte peut accueillir et ajouter des utilisateurs saisonniers | [Utilisateurs additionnels pour la haute saison](manage-users/additional-users-for-peak-season.md) |
 | Remonter à un niveau supérieur de l’onglet Configuration | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) |
 | Donner aux donneurs d’ordres l’accès à un ensemble d’adresses | [Groupes d’adresses pour les donneurs d’ordres](contractors/address-list-groups-for-contractors.md) |
 | Afficher les totaux d’articles sur les feuilles de chargement | [Agrégation des articles dans les feuilles de chargement](manage-document-templates/article-aggregation-in-loading-sheets.md) |
@@ -142,7 +131,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Planifier les tournées de nuit et les vrais points de départ des chauffeurs | [Améliorations des contraintes de planification](simulation/planning-constraint-enhancements.md) |
 | Vérifier où les livraisons sont validées, et planifier les tournées avec des vitesses selon l’heure | [Contrôle de distance par géorepérage et congestion horaire](geofence-distance-check-and-hourly-congestion.md) |
 | Comparer le mode Sans Itinéraire et le mode Itinéraire | [Mode Sans Itinéraire et mode Itinéraire](case-studies/mode-sans-itineraire/no-route-mode-vs-route-mode.md) |
-| Voir les nouveautés | [Version d’automne 2026](fall-release-2026/fall-release-2026.md) et [Version d’hiver 2027](winter-release-2027/winter-release-2027.md) |
+| Voir les nouveautés | [Version d’automne 2026](fall-release-2026/fall-release-2026.md) |
 | Trouver une rubrique par son nom | [Trouver une rubrique (A–Z)](reference/find-a-topic.md) |
 | Comprendre un terme | [Glossaire](reference/glossary.md) |
 

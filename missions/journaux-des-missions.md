@@ -88,6 +88,5 @@ La preuve de livraison peut inclure :
 ## Rubriques connexes
 
 * [Missions](README.md)
-* [Historique des modifications de mission](mission-change-history.md)
 * [Journaux d’audit](auditlogs.md)
 * [Afficher les informations d’une mission](understanding-the-missions-page/view-a-mission-information.md)

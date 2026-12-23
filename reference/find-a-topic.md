@@ -38,12 +38,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Attribution des sous-zones](../case-studies/assigning-sub-zones.md) | Études de cas | Transformez les formes de la carte en territoires opérationnels en les attribuant à des équipes et livreurs spécifiques. |
 | [Attribution des zones aux missions](../case-studies/assigning-zones-to-missions.md) | Études de cas | Cette fonctionnalité associe automatiquement les nouvelles missions à des secteurs de livraison prédéfinis dès leur entrée dans le système. |
 
-## B
-
-| Rubrique | Section | Ce qu’elle vous permet de faire |
-| -------- | ------- | ------------------------------- |
-| [Barre d’actions rapides](../missions/understanding-the-missions-page/quick-action-toolbar.md) | Missions | La barre d’actions rapides vous permet d’épingler depuis le menu Actions les actions que vous utilisez le plus, pour qu’elles apparaissent sous forme de boutons dans la barre de la page Missions et se lancent en un clic. |
-
 ## C
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
@@ -172,7 +166,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Héritage de l’enfant vers le parent](../manage-container-types/childtoparentinheritance.md) | Gérer les types de conteneurs | L’héritage de l’enfant vers le parent synchronise automatiquement les données des conteneurs enfants vers les conteneurs parents. |
 | [Héritage du parent vers l’enfant](../manage-container-types/parenttochildinheritance.md) | Gérer les types de conteneurs | La fonctionnalité Héritage du parent vers l’enfant synchronise automatiquement les paramètres d’un conteneur parent vers ses conteneurs enfants. |
 | [Hériter des données de mission depuis la liste des sous-traitants et des adresses](../missions/custom-fields/inherit-mission-data-from-contractor-and-address-list.md) | Missions | Cette fonctionnalité accélère la création des missions en héritant automatiquement des données des champs personnalisés, ce qui réduit la saisie manuelle. |
-| [Historique des modifications de mission](../missions/mission-change-history.md) | Missions | Ouvrez l’onglet Modifications de la fiche d’expédition d’une mission pour voir qui a modifié la mission, quand, depuis quelle source (back-office, scan, import, API, modification groupée ou mobile), et chaque champ avant et après, puis exportez l’historique. |
 
 ## I
 
@@ -204,7 +197,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
-| [Ma liste d’adresses](../my-address-list.md) | Gérer la liste globale d’adresses | Ma liste d’adresses donne à chaque utilisateur du back-office un carnet d’adresses privé, dont les adresses apparaissent dans la saisie semi-automatique de l’adresse de livraison lorsque vous créez une mission. |
 | [Mapper les champs d’adresse depuis la liste globale d’adresses](../missions/map-the-addresses-fields-from-the-global-address-list.md) | Missions | La Liste d’adresses globale offre désormais un contrôle amélioré sur la manière dont les adresses sont gérées et consultées dans Nomadia Delivery. |
 | [Mettre à jour le statut des missions en masse](../missions/bulk-update-mission-status.md) | Missions | La mise à jour en masse du statut des missions vous permet de modifier le statut de plusieurs missions en une seule action, au lieu de mettre à jour chaque mission une par une. |
 | [Missions](../missions/README.md) | Missions | Utilisez ces pages pour créer, configurer et gérer les missions dans Nomadia Delivery. |
@@ -215,7 +207,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Mobile - Rôles et droits](../manage-users/mobile-roles-and-rights.md) | Gérer les utilisateurs | Les rôles et droits contrôlent les opérations qu’un utilisateur mobile peut effectuer. |
 | [Mode Sans Itinéraire et mode Itinéraire](../case-studies/mode-sans-itineraire/no-route-mode-vs-route-mode.md) | Études de cas | Comparez le mode Sans Itinéraire et le mode Itinéraire, et choisissez le mode adapté à vos opérations. |
 | [Mode Sans Itinéraire](../case-studies/mode-sans-itineraire/README.md) | Études de cas | Le mode Sans Itinéraire est conçu pour les entreprises qui privilégient la gestion des missions et la traçabilité plutôt que l’optimisation complexe des itinéraires. |
-| [Modèles de colonnes d’export enregistrés](../missions/understanding-the-missions-page/saved-export-column-templates.md) | Missions | Enregistrez une sélection de colonnes comme modèle nommé dans la fenêtre Exporter les données, choisissez qui peut l’utiliser et sélectionnez-le à chaque export d’un rapport récurrent. |
 | [Modèles personnalisés](../manage-notifications/customtemplates.md) | Gérer les notifications | Modèles personnalisés est une fonctionnalité de Nomadia Delivery qui vous permet de personnaliser les e-mails de notification envoyés à vos clients. |
 | [Modifier en masse les données de mission](../missions/bulk-edit-mission-data.md) | Missions | L’édition en masse des données de mission permet des mises à jour à grande échelle des informations de mission, réduisant les efforts manuels et gagnant du temps en évitant les tâches répétitives. |
 | [Modifier l’ordre des raccourcis de statut des missions](../missions/understanding-the-missions-page/change-the-order-of-mission-status-shortcuts.md) | Missions | Modifiez l’ordre des raccourcis de statut des missions sur la page Missions afin qu’ils s’affichent dans la séquence de votre choix. |
@@ -228,7 +219,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Navigation par fil d’Ariane dans la configuration](../configuration-breadcrumb-navigation.md) | Navigation par fil d’Ariane dans la configuration | La navigation par fil d’Ariane dans la configuration vous permet d’accéder à n’importe quel niveau de l’onglet Configuration en un clic. |
 | [Nomadbot](../chatbot.md) | Nomadbot | La fonctionnalité Nomadbot de Nomadia Delivery fournit un assistant virtuel automatisé aux répartiteurs et aux planificateurs. |
 | [Notifications groupées pour les missions de conteneur](../manage-container-types/groupnotificationsforthecontainermissions.md) | Gérer les types de conteneurs | Les notifications groupées pour les missions de conteneur regroupent les alertes de plusieurs missions simultanément. |
-| [Nouveaux KPI du tableau de bord et courbes de performance](../new-dashboard-kpis-and-performance-curves.md) | Tableaux de bord personnalisés | Ajoutez les nouveaux KPI de missions à un tableau de bord, divisez une courbe par utilisateur, succursale, secteur ou chargeur, profitez d’un comptage exact des missions à plusieurs étapes et filtrez tous les widgets liés en une fois. |
 
 ## O
 
@@ -237,7 +227,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Optimisation des missions pour l’agence](../case-studies/optimizing-missions-for-agency.md) | Études de cas | Nomadia Delivery automatise le processus, de la sélection des missions à la création d’itinéraires optimisés. |
 | [Optimiser les livraisons](../simulation/simulation-deliveries-optimize.md) | Simulation | Cette page explique comment optimiser les livraisons sélectionnées dans une simulation. |
 | [Ordonnancer un seul itinéraire](../simulation/simulation-deliveries-single-route-ordering.md) | Simulation | Cette page explique comment utiliser Ordonnancement sur un seul itinéraire pour construire une séquence optimisée unique avec les livraisons que vous sélectionnez. |
-| [Ordre des statuts unifié pour les missions de conteneur](../manage-container-types/unified-status-order-for-container-missions.md) | Gérer les types de conteneurs | L’ordre des statuts unifié permet à un administrateur de classer une seule fois les statuts pour tout le compte, et applique cet ordre automatiquement à chaque mission enfant de vos conteneurs. |
 
 ## P
 
@@ -245,10 +234,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | -------- | ------- | ------------------------------- |
 | [Page d’accueil](../page-daccueil/README.md) | Page d’accueil | Utilisez les pages de cette section pour comprendre et configurer la page d’accueil de Nomadia Delivery. |
 | [Paramètres de blocage d’itinéraire](../case-studies/route-blocking-settings.md) | Études de cas | Le blocage des itinéraires empêche systématiquement les conducteurs de démarrer des itinéraires contenant des articles de grande valeur jusqu’à ce qu’un planificateur les examine. |
-| [Périmètre d’export configurable](../missions/understanding-the-missions-page/configurable-export-scope.md) | Missions | Le périmètre d’export configurable vous permet de choisir les colonnes du fichier lorsque vous exportez une liste : les colonnes visibles, toutes les colonnes ou une configuration enregistrée, avec les champs de votre choix. |
 | [Permutation du sous-traitant vers la zone de secours](../case-studies/subcontractor-swap-to-backup-zone.md) | Études de cas | Cette fonctionnalité vous permet de réaffecter rapidement des missions lorsqu’un sous-traitant principal n’est pas disponible. |
-| [Personnalisation du portail collaborateur](../collaborator-portal-customization.md) | Personnalisation du portail collaborateur | Adaptez le portail collaborateur dans Configuration > Affichage et navigation : ordre et visibilité des modules, page de démarrage, actions rapides de l’accueil, colonnes du formulaire d’expédition, couleurs et logos, avec un aperçu avant d’enregistrer. |
-| [Protection contre les modifications simultanées des missions](../missions/mission-concurrent-edit-guard.md) | Missions | La protection vous avertit lorsque vous enregistrez une mission qu’un autre utilisateur a modifiée depuis son ouverture, et vous permet de charger la dernière version, pour qu’aucune modification ne soit perdue sans avertissement. |
 | [Permutation du sous-traitant vers la zone principale](../case-studies/subcontractor-swap-to-primary-zone.md) | Études de cas | Annuler une permutation de sous-traitant vous permet de restaurer rapidement les missions dans leur configuration d’origine de zone principale. |
 | [Personnalisation des libellés de statut](../missions/customizing-status-labels.md) | Missions | Auparavant, les statuts dans Nomadia Delivery étaient statiques et ne pouvaient pas être personnalisés pour s’adapter aux flux de travail des clients. |
 | [Personnalisation des modèles Word](../manage-document-templates/customizing-word-templates.md) | Gérer les modèles de documents | Ce guide fournit des instructions étape par étape pour personnaliser votre modèle Word utilisé dans la fonctionnalité d’export PDF, vous permettant de télécharger des documents liés à la livraison tels que les feuilles de tournée, les feuilles de… |
@@ -322,7 +308,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
-| [Utilisateurs additionnels pour la haute saison](../manage-users/additional-users-for-peak-season.md) | Gérer les utilisateurs | Ouvrez Mon abonnement dans le menu de votre compte pour voir vos utilisateurs à temps plein et additionnels, les utilisateurs activés (un utilisateur web et mobile compte une seule fois) et les utilisateurs chargeurs, puis ajoutez des utilisateurs saisonniers dans votre quota additionnel. |
 | [Utiliser les informations graphiques](../simulation/simulation-map-graphical-information.md) | Simulation | Cette page explique comment utiliser Informations graphiques pour colorer la carte ou afficher la densité des points qui s’y trouvent. |
 
 ## V
@@ -334,7 +319,6 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Verrouiller et déverrouiller des livraisons](../simulation/simulation-deliveries-lock-unlock.md) | Simulation | Cette page explique comment verrouiller des livraisons pour les conserver telles quelles, et comment les déverrouiller à nouveau. |
 | [Version d’automne 2026](../fall-release-2026/fall-release-2026.md) | Dernières mises à jour | La version d’automne 2026 vous donne plus de contrôle sur les missions, les conteneurs, les tickets et les intégrations. |
 | [Version d’été 2026](../summer-release-topics-2026/summer-release-topics-2026.md) | Dernières mises à jour | La version d’été 2026 apporte de nouvelles fonctionnalités dans le mode sans itinéraire, la gestion des conteneurs, les tournées, les missions, les donneurs d’ordres et les notifications. |
-| [Version d’hiver 2027](../winter-release-2027/winter-release-2027.md) | Dernières mises à jour | La version d’hiver 2027 vous donne plus de contrôle sur les données que vous exportez, avec un périmètre d’export configurable, protège vos modifications grâce à une protection contre les modifications simultanées et ajoute une barre d’actions rapides. |
 | [Visibilité des blocs du carnet d’adresses par profil utilisateur](../contractors/address-list-block-visibility-per-user-profile.md) | Sous-traitants | La visibilité des blocs du carnet d’adresses par profil utilisateur permet aux administrateurs de décider quels blocs du carnet d’adresses chaque rôle voit. |
 | [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md) | Missions | Les missions Visit constituent une nouvelle catégorie de tâches opérationnelles qui permettent aux transporteurs de planifier des visites chez les clients sans avoir à gérer les enlèvements ou les livraisons de colis. |
 | [Vue Gantt](../routes/ganttview.md) | Itinéraires | La vue Gantt affiche les informations complètes des itinéraires dans Nomadia Delivery. |
