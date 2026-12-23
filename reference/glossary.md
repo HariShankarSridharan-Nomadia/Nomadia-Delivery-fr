@@ -92,6 +92,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Valider une tournée** | Confirmer les tournées d’une simulation pour qu’elles puissent être utilisées et publiées. Voir [Valider les itinéraires](../simulation/simulation-routes-validate.md). |
 | **Visite** | Un type de mission pour une visite chez un client sans collecte ni livraison. Voir [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md). |
 | **Vue Gantt** | Une vue chronologique des tournées et de leurs arrêts. Voir [Vue Gantt](../routes/ganttview.md). |
+| **Vue tournée unique** | La vue de la tuile des tournées qui affiche une tournée sur sa ligne de temps avec le tableau de ses événements. Ouvrez-la en double-cliquant sur une tournée dans la vue Gantt. Voir [Nouvelle interface des missions, des tournées et des formulaires](../missions/redesigned-missions-routes-and-forms.md). |
 | **Zone de secours** | Un secteur secondaire temporaire utilisé lorsque le sous-traitant d’une zone principale n’est pas disponible. Voir [Création d'une zone de secours](../case-studies/creating-backup-zone.md). |
 | **Zone postale** | Une zone de livraison définie par des codes postaux. Voir [Gérer les zones postales](../manage-studies-and-zones/manage-postal-zones.md). |
 | **Zone principale** | Le secteur de livraison principal affecté à une équipe ou à un sous-traitant. Voir [Création d’une étude avec zone principale](../case-studies/study-creation-with-primary-zone.md). |

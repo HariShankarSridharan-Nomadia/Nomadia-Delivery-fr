@@ -25,6 +25,7 @@
   * [Journaux des missions](missions/journaux-des-missions.md)
   * [Protection contre les modifications simultanées des missions](missions/mission-concurrent-edit-guard.md)
   * [Historique des modifications de mission](missions/mission-change-history.md)
+  * [Nouvelle interface des missions, des tournées et des formulaires](missions/redesigned-missions-routes-and-forms.md)
   * [Journaux d’audit](missions/auditlogs.md)
   * [Sélectionner des missions sur la carte](missions/select-missions-from-the-map.md)
   * [Modifier en masse les données de mission](missions/bulk-edit-mission-data.md)

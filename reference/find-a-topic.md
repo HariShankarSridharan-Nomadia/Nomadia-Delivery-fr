@@ -231,6 +231,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Nomadbot](../chatbot.md) | Nomadbot | La fonctionnalité Nomadbot de Nomadia Delivery fournit un assistant virtuel automatisé aux répartiteurs et aux planificateurs. |
 | [Notifications groupées pour les missions de conteneur](../manage-container-types/groupnotificationsforthecontainermissions.md) | Gérer les types de conteneurs | Les notifications groupées pour les missions de conteneur regroupent les alertes de plusieurs missions simultanément. |
 | [Nouveaux KPI du tableau de bord et courbes de performance](../new-dashboard-kpis-and-performance-curves.md) | Tableaux de bord personnalisés | Ajoutez les nouveaux KPI de missions à un tableau de bord, divisez une courbe par utilisateur, succursale, secteur ou chargeur, profitez d’un comptage exact des missions à plusieurs étapes et filtrez tous les widgets liés en une fois. |
+| [Nouvelle interface des missions, des tournées et des formulaires](../missions/redesigned-missions-routes-and-forms.md) | Missions | Utilisez la nouvelle liste des missions et le menu Actions, passez la tuile des tournées en vue Gantt, liste, calendrier ou tournée unique, et créez ou modifiez des missions avec le nouvel assistant de création et le nouvel éditeur de mission. |
 
 ## O
 

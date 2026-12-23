@@ -134,6 +134,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Vérifier combien d’utilisateurs mon compte peut accueillir et ajouter des utilisateurs saisonniers | [Utilisateurs additionnels pour la haute saison](manage-users/additional-users-for-peak-season.md) |
 | Trouver les missions qui remplissent un ensemble de conditions ou un autre (ET/OU) | [Filtres avancés ET/OU](missions/understanding-the-missions-page/advanced-and-or-filters.md) |
 | Transformer un PDF ou un document Word existant en nouveau modèle de document avec l’IA | [Import de modèles de documents par IA](manage-document-templates/ai-document-template-import.md) |
+| Me repérer dans les nouveaux écrans Missions, Tournées et formulaires de mission | [Nouvelle interface des missions, des tournées et des formulaires](missions/redesigned-missions-routes-and-forms.md) |
 | Remonter à un niveau supérieur de l’onglet Configuration | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) |
 | Donner aux donneurs d’ordres l’accès à un ensemble d’adresses | [Groupes d’adresses pour les donneurs d’ordres](contractors/address-list-groups-for-contractors.md) |
 | Afficher les totaux d’articles sur les feuilles de chargement | [Agrégation des articles dans les feuilles de chargement](manage-document-templates/article-aggregation-in-loading-sheets.md) |

@@ -92,5 +92,6 @@ L’historique des modifications de la mission est exporté, pour que vous puiss
 * [Missions](README.md)
 * [Journaux des missions](journaux-des-missions.md)
 * [Protection contre les modifications simultanées des missions](mission-concurrent-edit-guard.md)
+* [Nouvelle interface des missions, des tournées et des formulaires](redesigned-missions-routes-and-forms.md)
 * [Afficher les informations d’une mission](understanding-the-missions-page/view-a-mission-information.md)
 * [Version d’hiver 2027](../winter-release-2027/winter-release-2027.md)
