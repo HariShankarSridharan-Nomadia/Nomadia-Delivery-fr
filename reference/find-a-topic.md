@@ -179,6 +179,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
+| [Import de modèles de documents par IA](../manage-document-templates/ai-document-template-import.md) | Gérer les modèles de documents | Cliquez sur Nouveau modèle, puis sur Importer un document : importez un PDF ou un DOCX à vos couleurs, vérifiez les variables que l’IA propose pour chaque champ, appliquez-les au brouillon et peaufinez-le dans l’éditeur de modèles. |
 | [Importer des missions](../missions/import-missions/README.md) | Missions | Importez des missions depuis un fichier Excel sur la page Missions pour créer de nombreuses missions en une seule fois. |
 | [Importer et exporter des configurations de mission en JSON](../missions/import-and-export-mission-configurations-as-json.md) | Missions | L’import et l’export des configurations de mission en JSON vous permettent de transférer des configurations du créateur et de l’éditeur de mission d’un compte à un autre, par exemple d’un environnement de test vers la production. |
 | [Interaction avec l’iFrame](../case-studies/mode-sans-itineraire/affecter-aux-sous-traitants/interaction-avec-liframe.md) | Études de cas | Cette fonctionnalité vous permet de communiquer directement avec les sous-traitants via une interface externe intégrée. |

@@ -85,3 +85,4 @@ Lorsque vous générez des étiquettes, la fenêtre **Générer des étiquettes*
 * [Agrégation des articles dans les feuilles de chargement](article-aggregation-in-loading-sheets.md)
 * [Missions de drop shipping](../missions/drop-shipping-missions.md)
 * [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md)
+* [Import de modèles de documents par IA](ai-document-template-import.md)

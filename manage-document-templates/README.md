@@ -153,3 +153,4 @@ Les modèles de documents sont supprimés avec succès.
 * [Accès à eCMR](accessing-ecmr.md)
 * [QR codes sur les extraits de mission](qr-codes-on-mission-extracts.md)
 * [Prise en charge des documents par type de mission](document-support-by-mission-type.md)
+* [Import de modèles de documents par IA](ai-document-template-import.md)
