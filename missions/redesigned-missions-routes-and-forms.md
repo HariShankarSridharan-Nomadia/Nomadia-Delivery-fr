@@ -97,4 +97,5 @@ L’éditeur de mission reprend l’assistant de création, onglets compris. Pou
 * [Comprendre la page des missions](understanding-the-missions-page/README.md)
 * [Barre d’actions rapides](understanding-the-missions-page/quick-action-toolbar.md)
 * [Historique des modifications de mission](mission-change-history.md)
+* [Dispositions de l’espace de travail](workspace-layouts.md)
 * [Version d’hiver 2027](../winter-release-2027/winter-release-2027.md)
