@@ -208,6 +208,7 @@
   * [Report par le client](booking-portal/rescheduling-by-customer.md)
     * [Reporter plusieurs fois un créneau préréservé](booking-portal/prebookingtheslotmultipletimes.md)
   * [Relances automatiques de réservation de créneau](booking-portal/automated-slot-booking-reminders.md)
+  * [Pages expérience client](booking-portal/customer-experience-pages.md)
 * [Configuration de sondages personnalisés](configuring-customized-surveys.md)
   * [Photos de l’état du véhicule](vehicle-condition-photos.md)
 * [Personnaliser les onglets de navigation](customize-navigation-tabs.md)

@@ -80,3 +80,4 @@ Vous n’avez rien à faire. Lorsque le client réserve un créneau, les relance
 * [Portail de réservation](README.md)
 * [Configurer le portail](booking-slots/configure-the-portal.md)
 * [Enregistrement d’un donneur d’ordres](../contractors/register-a-contractor.md)
+* [Pages expérience client](customer-experience-pages.md)
