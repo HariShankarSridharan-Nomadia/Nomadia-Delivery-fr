@@ -105,3 +105,4 @@ Prérequis :
 * [Éditeur d’itinéraire](routes/routeeditor.md)
 * [Vue Gantt](routes/ganttview.md)
 * [Vue tableau](routes/tableview.md)
+* [Alertes de capacité des tournées](route-capacity-alerts.md)

@@ -186,6 +186,7 @@
     * [Envoyer des comptes-rendus par e-mail via l’API](manage-notifications/send-email-reports-via-api.md)
   * [SMS](manage-notifications/sms.md)
 * [Gestion des alertes](alertmanagement.md)
+* [Alertes de capacité des tournées](route-capacity-alerts.md)
 * [Contrôle de distance par géorepérage et congestion horaire](geofence-distance-check-and-hourly-congestion.md)
 * [Gérer les études et les zones](manage-studies-and-zones/README.md)
   * [Gérer les zones postales](manage-studies-and-zones/manage-postal-zones.md)

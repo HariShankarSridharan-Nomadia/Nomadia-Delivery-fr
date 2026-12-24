@@ -138,6 +138,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Mettre à jour de nombreux donneurs d’ordres, sous-traitants ou utilisateurs en une seule action | [Modification en masse des donneurs d’ordres, des sous-traitants et des utilisateurs](contractors/bulk-edit-contractors-subcontractors-and-users.md) |
 | Enregistrer mon agencement de panneaux comme disposition et changer de disposition en un clic | [Dispositions de l’espace de travail](missions/workspace-layouts.md) |
 | Concevoir les pages que mes clients utilisent pour suivre leur livraison | [Pages expérience client](booking-portal/customer-experience-pages.md) |
+| Vérifier que chaque véhicule peut transporter sa tournée, et recevoir une alerte quand une tournée dépasse sa capacité | [Alertes de capacité des tournées](route-capacity-alerts.md) |
 | Remonter à un niveau supérieur de l’onglet Configuration | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) |
 | Donner aux donneurs d’ordres l’accès à un ensemble d’adresses | [Groupes d’adresses pour les donneurs d’ordres](contractors/address-list-groups-for-contractors.md) |
 | Afficher les totaux d’articles sur les feuilles de chargement | [Agrégation des articles dans les feuilles de chargement](manage-document-templates/article-aggregation-in-loading-sheets.md) |
